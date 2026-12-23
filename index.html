@@ -402,19 +402,34 @@
     @media (prefers-reduced-motion: reduce) {
       * { transition: none !important; }
     }
+
+/* mobile menu */
+.nav-toggle { display: none; background: transparent; border: 1px solid var(--ghost); color: var(--pale); font-family: var(--mono); font-size: .7rem; letter-spacing: .15em; text-transform: uppercase; padding: .6rem 1rem; cursor: pointer; }
+.nav-links a.active { color: var(--white); }
+section[id] { scroll-margin-top: 3rem; }
+@media (max-width: 768px) {
+  nav.site-nav { flex-wrap: wrap; }
+  .nav-toggle { display: block; }
+  nav.site-nav .nav-links { display: none; width: 100%; flex-direction: column; gap: 0; }
+  nav.site-nav.open { background: var(--ink); }
+  nav.site-nav.open .nav-links { display: flex; }
+  nav.site-nav .nav-links a { display: block; padding: .8rem 0; }
+}
   </style>
 </head>
 <body>
 
   <!-- NAV -->
-  <nav>
-    <span class="nav-logo">Pentesilea Road</span>
-    <ul class="nav-links">
-      <li><a href="#music">Music</a></li>
-      <li><a href="sonnets.html">Sonnets</a></li>
-      <li><a href="reviews.html">Reviews</a></li>
+  <nav class="site-nav">
+    <a class="nav-logo" href="index.html">Pentesilea Road</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.parentNode.classList.toggle('open'))">Menu</button>
+    <ul class="nav-links" onclick="this.parentNode.classList.remove('open');this.previousElementSibling.setAttribute('aria-expanded',false)">
+      <li><a href="index.html#music">Music</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="index.html#about">Band</a></li>
+      <li><a href="reviews.html">Press</a></li>
+      <li><a href="index.html#connect">Contact</a></li>
       <li><a href="nudge.html">The Nudge Unit</a></li>
-      <li><a href="#connect">Connect</a></li>
     </ul>
   </nav>
 
@@ -511,19 +526,8 @@
         <div class="video-wrap">
           <iframe src="https://www.youtube.com/embed/Q58lrtntFLg" title="The Geometry of Nothing" allowfullscreen loading="lazy"></iframe>
         </div>
-        <div class="video-wrap">
-          <iframe src="https://www.youtube.com/embed/pPWHBMdlcDg" title="Worlds Apart" allowfullscreen loading="lazy"></iframe>
-        </div>
-        <div class="video-wrap">
-          <iframe src="https://www.youtube.com/embed/VOG1pY7KmU4" title="Pentesilea Road video" allowfullscreen loading="lazy"></iframe>
-        </div>
-        <div class="video-wrap">
-          <iframe src="https://www.youtube.com/embed/o7Qin9us2KM" title="Pentesilea Road video 2" allowfullscreen loading="lazy"></iframe>
-        </div>
-        <div class="video-wrap">
-          <iframe src="https://www.youtube.com/embed/seHGbrCImj4" title="Pentesilea Road video 3" allowfullscreen loading="lazy"></iframe>
-        </div>
       </div>
+      <p style="margin-top:2rem;"><a class="btn btn-ghost" href="videos.html">All videos</a></p>
     </div>
   </section>
 
@@ -593,48 +597,20 @@
       <p class="section-label">Reviews</p>
       <h2>What They're <em>Saying</em></h2>
       <div class="reviews-grid">
-
         <div class="review-card">
-          <p class="review-quote">"Walking on the hard-rocking edge of the progressive world, a wandering traveller may stumble upon a rare gem called Pentesilea Road. And he'd be lucky!"</p>
-          <p class="review-source"><a href="https://www.musicarockprogresivo.wordpress.com/2021/11/30/pentesilea-road-pentesilea-road-album-review/" target="_blank" rel="noopener">Rock Progresivo</a></p>
+          <p class="review-quote">"An ABSOLUTE masterpiece, just like the first one! Over 100 minutes of awesome prog rock/metal. References: Vanden Plas, Everon, Subsignal, Fates Warning. This will end up high in my year list for sure."</p>
+          <p class="review-source"><a href="https://www.rockreport.be/albums/pentesilea-road-sonnets-from-the-drowsiness" target="_blank" rel="noopener">Rock Report</a></p>
         </div>
-
         <div class="review-card">
-          <p class="review-quote">"When Post-Progressive Rock meets the finer elements of Progressive Metal and is polished with a seasoning of Rush's Geddy Lee alongside influences reminiscent of former Queensrÿche front man Geoff Tate — then you have a product of musical mastery."</p>
+          <p class="review-quote">"An overall very good release — 8/10. I never found any songs that can be labelled as fillers. This album found its way to my ears many times and I enjoyed every spin."</p>
+          <p class="review-source"><a href="https://www.dprp.net/reviews/2025/029#pentesilea-road" target="_blank" rel="noopener">DPRP (8/10)</a></p>
+        </div>
+        <div class="review-card">
+          <p class="review-quote">"When Post-Progressive Rock meets the finer elements of Progressive Metal — polished with a seasoning of Rush's Geddy Lee and influences reminiscent of Queensrÿche's Geoff Tate — then you have a product of musical mastery."</p>
           <p class="review-source"><a href="https://www.seaoftranquility.org/reviews.php?op=showcontent&id=22905" target="_blank" rel="noopener">Sea of Tranquility</a></p>
         </div>
-
-        <div class="review-card">
-          <p class="review-quote">"This record may be the closest thing to a new Fates Warning album in its own unique way. Multilayered and carefully constructed — a crossroad of inspirations from jazz and blues to progressive metal to post-rock soundscapes."</p>
-          <p class="review-source"><a href="https://kickassforever.com" target="_blank" rel="noopener">Kick Ass Forever</a></p>
-        </div>
-
-        <div class="review-card">
-          <p class="review-quote">"A debut album that makes you sit up and take notice and whets your appetite for much more. All that's missing now is a tour with Fates Warning."</p>
-          <p class="review-source"><a href="http://www.adnoctum.de" target="_blank" rel="noopener">Ad Noctum</a></p>
-        </div>
-
-        <div class="review-card">
-          <p class="review-quote">"Topklasse, pure topklasse."</p>
-          <p class="review-source"><a href="https://www.musika.be/2025/12/08/pentesilea-road-sonnets-from-the-drowsiness/" target="_blank" rel="noopener">Musika (Sonnets from the Drowsiness)</a></p>
-        </div>
-
-        <div class="review-card">
-          <p class="review-quote">"The band's second album is the kind of record that spares no ambition."</p>
-          <p class="review-source"><a href="https://www.progarchives.com/Review.asp?id=3221754" target="_blank" rel="noopener">Progarchives (Sonnets from the Drowsiness)</a></p>
-        </div>
-
-        <div class="review-card">
-          <p class="review-quote">"A marvellous debut album — great melodic work, stunning guitar, excellent songwriting. Another prog rock/metal gem from Italy: buy or die!"</p>
-          <p class="review-source"><a href="https://www.backgroundmagazine.nl/CDreviews/PentesileaRoadPentesileaRoad.html" target="_blank" rel="noopener">Background Magazine</a></p>
-        </div>
-
-        <div class="review-card">
-          <p class="review-quote">"#30 — 2021 Top 50 Prog Albums"</p>
-          <p class="review-source"><a href="https://uniquehighfidelity.wixsite.com/denimandleather/post/2021-top-50-prog-albums" target="_blank" rel="noopener">Unique High Fidelity</a></p>
-        </div>
-
       </div>
+      <p style="margin-top:2rem;"><a class="btn btn-ghost" href="reviews.html">All reviews &amp; interviews</a></p>
     </div>
   </section>
 

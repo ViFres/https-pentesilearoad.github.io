@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pentesilea Road — music videos." />
+  <title>Pentesilea Road — Videos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inconsolata:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="nav-logo" href="index.html">Pentesilea Road</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.parentNode.classList.toggle('open'))">Menu</button>
+    <ul class="nav-links" onclick="this.parentNode.classList.remove('open');this.previousElementSibling.setAttribute('aria-expanded',false)">
+      <li><a href="index.html#music">Music</a></li>
+      <li><a href="videos.html" class="active">Videos</a></li>
+      <li><a href="index.html#about">Band</a></li>
+      <li><a href="reviews.html">Press</a></li>
+      <li><a href="index.html#connect">Contact</a></li>
+      <li><a href="nudge.html">The Nudge Unit</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <div class="section-inner">
+      <p class="section-label">Visual</p>
+      <h1><em>Videos</em></h1>
+    </div>
+  </div>
+
+  <section>
+    <div class="section-inner">
+      <div class="videos-grid">
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/WJPYVXyst-4" title="Echo of Silence" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/Q58lrtntFLg" title="The Geometry of Nothing" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/pPWHBMdlcDg" title="Worlds Apart" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/VOG1pY7KmU4" title="Pentesilea Road video" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/o7Qin9us2KM" title="Pentesilea Road video 2" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/seHGbrCImj4" title="Pentesilea Road video 3" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a class="nav-logo footer-logo" href="index.html">Pentesilea Road</a>
+    <div class="footer-links">
+      <a href="index.html#music">Music</a>
+      <a href="videos.html">Videos</a>
+      <a href="index.html#about">Band</a>
+      <a href="reviews.html">Press</a>
+      <a href="index.html#connect">Contact</a>
+      <a href="nudge.html">The Nudge Unit</a>
+    </div>
+    <span class="footer-note">© Pentesilea Road · All Rights Reserved</span>
+  </footer>
+
+</body>
+</html>
