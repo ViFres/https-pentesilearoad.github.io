@@ -47,14 +47,16 @@
 </head>
 <body>
 
-  <nav>
+  <nav class="site-nav">
     <a class="nav-logo" href="index.html">Pentesilea Road</a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="sonnets.html">Sonnets</a></li>
-      <li><a href="reviews.html" class="active">Reviews</a></li>
+    <button class="nav-toggle" type="button" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.parentNode.classList.toggle('open'))">Menu</button>
+    <ul class="nav-links" onclick="this.parentNode.classList.remove('open');this.previousElementSibling.setAttribute('aria-expanded',false)">
+      <li><a href="index.html#music">Music</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="index.html#about">Band</a></li>
+      <li><a href="reviews.html" class="active">Press</a></li>
+      <li><a href="index.html#connect">Contact</a></li>
       <li><a href="nudge.html">The Nudge Unit</a></li>
-      <li><a href="index.html#connect">Connect</a></li>
     </ul>
   </nav>
 
@@ -265,12 +267,14 @@
 
   <footer>
     <a class="nav-logo footer-logo" href="index.html">Pentesilea Road</a>
-    <nav class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="sonnets.html">Sonnets</a>
-      <a href="reviews.html">Reviews</a>
+    <div class="footer-links">
+      <a href="index.html#music">Music</a>
+      <a href="videos.html">Videos</a>
+      <a href="index.html#about">Band</a>
+      <a href="reviews.html">Press</a>
+      <a href="index.html#connect">Contact</a>
       <a href="nudge.html">The Nudge Unit</a>
-    </nav>
+    </div>
     <span class="footer-note">© Pentesilea Road · All Rights Reserved</span>
   </footer>
 
